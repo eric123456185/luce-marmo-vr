@@ -1,1 +1,9 @@
-# luce-marmo-vr
+# 石与光 · 意式住宅全景
+
+[进入全景](https://eric123456185.github.io/luce-marmo-vr/)
+
+拖动环视，双指或滚轮缩放。点击房间标记或左下角「场景」切换空间。选择早晨、正午或傍晚后，可单独开关室内灯。右边的立方体打开全屋模型，眼睛图标可隐藏控件。
+
+室内图像为 Blender 概念渲染，窗外环境和日照均为模拟。全屋模型为轻量化展示版本。
+
+使用 Three.js、qrcode-generator 和 Poly Haven 的 American Walnut Veneer、Hotel Rooftop Balcony 素材。
