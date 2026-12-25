@@ -7,3 +7,4 @@
 室内图像为 Blender 概念渲染，窗外环境和日照均为模拟。全屋模型为轻量化展示版本。
 
 使用 Three.js、qrcode-generator 和 Poly Haven 的 American Walnut Veneer、Hotel Rooftop Balcony 素材。
+另使用 Poly Haven 的 Mid Century Lounge Chair、Modern Arm Chair 01、Throw Pillows 01、Rough Linen、Leather White 素材（CC0）。
