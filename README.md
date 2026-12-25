@@ -8,3 +8,4 @@
 
 使用 Three.js、qrcode-generator 和 Poly Haven 的 American Walnut Veneer、Hotel Rooftop Balcony 素材。
 另使用 Poly Haven 的 Mid Century Lounge Chair、Modern Arm Chair 01、Throw Pillows 01、Rough Linen、Leather White 素材（CC0）。
+新版软装加入 Poly Haven 的 Brown Leather 粗糙度贴图。客厅和餐厅可通过家具旁的加号打开高清特写。
