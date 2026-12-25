@@ -10,3 +10,5 @@
 另使用 Poly Haven 的 Mid Century Lounge Chair、Modern Arm Chair 01、Throw Pillows 01、Rough Linen、Leather White 素材（CC0）。
 新版软装加入 Poly Haven 的 Brown Leather 粗糙度贴图。客厅和餐厅可通过家具旁的加号转向家具并放大。
 七个固定机位各有六种模拟光照。各视角的局部陈设可能存在差异，尺寸请以原始图纸为准。
+
+高清版使用 Real-ESRGAN（Xintao Wang 等）进行全景纹理超分辨率处理。每个房间的 11 图像为底图，其他五张为光照系数图。请使用网页查看完整效果。
